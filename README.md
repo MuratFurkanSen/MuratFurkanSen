@@ -1,6 +1,6 @@
-# Hey, I'm Fixie 👋
+# Hey, I'm Murat Furkan Şen (a.k.a Fixie) 👋
 
-**Murat Furkan Şen · Computer Engineering · Dokuz Eylül University**
+**Computer Engineering · Dokuz Eylül University**
 
 I'm a software developer who likes figuring out what happens underneath the abstraction.
 

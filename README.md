@@ -1,4 +1,4 @@
-# Hey, I'm Murat Furkan Şen (a.k.a Fixie) 👋
+# Hey, I'm Murat Furkan Şen (a.k.a. Fixie) 👋
 
 **Computer Engineering · Dokuz Eylül University**
 
